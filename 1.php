@@ -7,6 +7,27 @@
         }
  ?>
 
+<?
+$idadegato = 8;
+if ($idadegato > 7) {
+    echo "o gato é sênior";
+}
+?>
+
+<?php
+$favoritos = array("ratinho de borracha","caixa de papelão","catnip");
+echo $favoritos[1];
+?>
+
+<?php
+function fazercarrinho($nomegatinho) {
+    return $nomegatinho . "a";
+}
+
+$nomegatinho = "mingau";
+$mensagemretorno = ($nomegatinho);
+echo $mensagemretorno . "\n";
+?>
 
 
 <!DOCTYPE html>
